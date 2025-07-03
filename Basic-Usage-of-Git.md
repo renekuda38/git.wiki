@@ -19,5 +19,6 @@
 - pull changes from github master
 ## `git checkout -b new-branch` 
 - create a new branch
+- a new branch can be merged to master
 ## `git status` 
 - check status of changes
