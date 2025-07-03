@@ -1,1 +1,1 @@
-Welcome to the git wiki!
+[Get the basics here] (https://github.com/renekuda38/git/wiki/Basic-Usage-of-Git)
