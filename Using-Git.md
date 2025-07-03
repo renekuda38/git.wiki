@@ -1,9 +1,23 @@
 # Basic commands
 ## `git init`
 - initializing your folder / project with git
-## `git add`
+## `git add <file>`
 - what you want to save (add to branch)
 - most of the time command `git add .` is used
 ## `git commit -m <message>`
 - actually commits (saves) the changes
 - switch `-m` used to type descriptive message about what have happened since last commit
+## `git log`
+- log of all your saved changes
+## `git checkout <hash of branch from git log cmd>`
+- go back to your previous version (but it goes to different branch)
+## `git commit -m <message>` 
+- save changes with message
+## `git push origin master` 
+- push changes to github new-branch
+## `git pull origin master` 
+- pull changes from github master
+## `git checkout -b new-branch` 
+- create a new branch
+## `git status` 
+- check status of changes
