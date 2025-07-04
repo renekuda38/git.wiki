@@ -1,2 +1,2 @@
-## [Install Git on macOS](https://github.com/renekuda38/git/wiki/Basic-Usage-of-Git)
-## [Get the basics here](https://github.com/renekuda38/git/wiki/Basic-Usage-of-Git)
+## [Installing Git on macOS](https://github.com/renekuda38/git/wiki/Basic-Usage-of-Git)
+## [Basic Usage of Git](https://github.com/renekuda38/git/wiki/Basic-Usage-of-Git)
