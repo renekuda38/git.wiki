@@ -33,3 +33,5 @@
 - once you merge and you do not need feature branch anymore, you can deleted it:
   - locally: `git branch -d feature`
   - GitHub: `git push origin --delete feature`
+### `git config --global credential.helper store`
+- save credentials
