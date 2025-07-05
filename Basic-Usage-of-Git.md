@@ -38,5 +38,6 @@
   - GitHub: `git push origin --delete feature`
 ### `git config --global credential.helper store`
 - save credentials
-### `get revert <hash>`
-### `get reset --hard`
+### `git revert <hash>`
+### `git reset --hard`
+### `git push --force origin master`
