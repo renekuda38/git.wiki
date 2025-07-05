@@ -25,4 +25,5 @@
 ### `git pull`
 - check https://github.com/renekuda38/git/wiki/Git-and-GitHub#having-repository-on-github-and-want-to-pull-it-locally
 ### `git push --set-upstream origin feature`
+### `git push --u origin feature`
 - set upstream for branch you switched to (working on _feature_ instead of _main_)
