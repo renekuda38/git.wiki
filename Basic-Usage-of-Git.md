@@ -17,7 +17,7 @@
 - push changes to github new-branch
 ### `git pull origin master` 
 - pull changes from github master
-### `git checkout -b <name-of-new-branch` 
+### `git checkout -b <name-of-new-branch>` 
 - create a new branch
 - a new branch can be merged to master
 ### `git status` 
