@@ -41,3 +41,4 @@
 ### `git revert <hash>`
 ### `git reset --hard`
 ### `git push --force origin master`
+### `git stash`
