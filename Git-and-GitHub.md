@@ -22,9 +22,13 @@ Password for 'https://renekuda38@github.com': <generate a token from https://git
 git clone https://github.com/user/<repository-name>.git
 ```
 ![Screenshot 2025-07-05 at 08 24 44](https://github.com/user-attachments/assets/c25c41ed-83e8-465e-99e3-247268c14200)
-### 2. After changes, you want to commit it back to GitHub
+### 2.1 After changes made locally, you want to commit it back to GitHub
 ``` bash
 git add .
 git commit -m "new commit"
 git push # can be prompted to input GitHub credentials
+```
+### 2.2 After changes made on Github, pull the updated files locally
+``` bash
+git pull origin master # or main
 ```
