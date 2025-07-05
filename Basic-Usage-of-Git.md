@@ -1,8 +1,8 @@
 # Basic commands
 ### `git init`
 - initializing your folder / project with git
-### `git add <file>`
-- what you want to save (add to branch)
+### `git add <file>` (opposite - `git reset <file>`)
+- what you want to save (add to branch, stage the file)
 - most of the time command `git add .` is used
 ### `git commit -m <message>`
 - actually commits (saves) the changes
