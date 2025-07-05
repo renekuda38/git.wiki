@@ -7,7 +7,7 @@ git add queries.sql
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/renekuda38/<repository-name>.git
-git push -u origin main
+git push -u origin main # if it's first push after creation of repository
 ```
 ### Github Login Prompt after `git push`
 ``` bash
