@@ -24,5 +24,5 @@ git clone https://github.com/user/<repository-name>.git
 ``` bash
 git add .
 git commit -m "new commit"
-git push # can be prompted to input GitHub credentials
+git push # can be prompted to input GitHub credentials https://github.com/renekuda38/git/wiki/Git-and-GitHub#github-login-prompt-after-git-push
 ```
