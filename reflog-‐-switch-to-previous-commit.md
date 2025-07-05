@@ -11,8 +11,8 @@ $ git branch
 * main # only this renamed branch will last, old main is deleted
 
 ```
-## Fix
-### Rebuild repos manually or fix via this solution:
+## Fix: Rebuild repos manually or fix via this solution
+### Solution
 ``` bash
 $ git branch state-now
 $ git reflog
