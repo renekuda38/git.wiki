@@ -9,6 +9,8 @@
 - switch `-m` used to type descriptive message about what have happened since last commit
 ### `git log`
 - log of all your saved changes
+### `git checkout <name of branch>`
+- switch to the desired branch
 ### `git checkout <hash of branch from git log cmd>`
 - go back to your previous version (but it goes to different branch)
 ### `git commit -m <message>` 
