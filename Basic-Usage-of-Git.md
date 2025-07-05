@@ -9,7 +9,7 @@
 - switch `-m` used to type descriptive message about what have happened since last commit
 ### `git log`
 - log of all your saved changes
-### `git checkout <name of branch>`
+### `git checkout <name of branch>` or `git switch <name of branch>`
 - switch to the desired branch
 ### `git checkout <hash of branch from git log cmd>`
 - go back to your previous version (but it goes to different branch)
@@ -19,7 +19,7 @@
 - push changes to github new-branch
 ### `git pull origin master` 
 - pull changes from github master
-### `git checkout -b <name-of-new-branch>` 
+### `git checkout -b <name-of-new-branch>` or `git switch -c <name-of-new-branch>`
 - create a new branch
 - a new branch can be merged to master
 ### `git status` 
