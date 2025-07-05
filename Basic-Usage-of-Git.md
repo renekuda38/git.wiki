@@ -28,4 +28,6 @@
 - set upstream for branch you switched to (working on _feature_ instead of _main_)
 ### `git merge feature`
 - if working on feature branch and then you want to save the changes you made to main
-- once you merge and you do not need feature branch anymore -> `git branch -d feature`
+- once you merge and you do not need feature branch anymore, you can deleted it:
+  - locally: `git branch -d feature`
+  - GitHub: `git push origin --delete feature`
