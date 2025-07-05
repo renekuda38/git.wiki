@@ -4,6 +4,8 @@
 ### `git add <file>` (opposite - `git reset <file>`)
 - what you want to save (add to branch, stage the file)
 - most of the time command `git add .` is used
+- stores info about what will go into commit -> the files are staged
+![Screenshot 2025-07-05 at 12 04 16](https://github.com/user-attachments/assets/01c19d4b-882e-4ab7-9363-6b2eb6527055)
 ### `git commit -m <message>`
 - actually commits (saves) the changes
 - switch `-m` used to type descriptive message about what have happened since last commit
