@@ -1,24 +1,26 @@
 # Basic commands
-## `git init`
+### `git init`
 - initializing your folder / project with git
-## `git add <file>`
+### `git add <file>`
 - what you want to save (add to branch)
 - most of the time command `git add .` is used
-## `git commit -m <message>`
+### `git commit -m <message>`
 - actually commits (saves) the changes
 - switch `-m` used to type descriptive message about what have happened since last commit
-## `git log`
+### `git log`
 - log of all your saved changes
-## `git checkout <hash of branch from git log cmd>`
+### `git checkout <hash of branch from git log cmd>`
 - go back to your previous version (but it goes to different branch)
-## `git commit -m <message>` 
+### `git commit -m <message>` 
 - save changes with message
-## `git push origin master` 
+### `git push origin master` 
 - push changes to github new-branch
-## `git pull origin master` 
+### `git pull origin master` 
 - pull changes from github master
-## `git checkout -b new-branch` 
+### `git checkout -b new-branch` 
 - create a new branch
 - a new branch can be merged to master
-## `git status` 
+### `git status` 
 - check status of changes
+### `git pull`
+- check https://github.com/renekuda38/git/wiki/Git-and-GitHub#having-repository-on-github-and-want-to-pull-it-locally
