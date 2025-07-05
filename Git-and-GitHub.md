@@ -15,3 +15,5 @@ Username for 'https://github.com': renekuda38
 Password for 'https://renekuda38@github.com': <generate a token from https://github.com/settings/tokens>
 ```
 ## Having repository on GitHub and want to pull it locally
+`git clone https://github.com/user/<repository-name>.git`
+![Screenshot 2025-07-05 at 08 24 44](https://github.com/user-attachments/assets/c25c41ed-83e8-465e-99e3-247268c14200)
