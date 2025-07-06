@@ -16,8 +16,6 @@
 - switch to the desired branch
 ### `git checkout <hash of branch from git log cmd>`
 - go back to your previous version (but it goes to different branch)
-### `git commit -m <message>` 
-- save changes with message
 ### `git push origin master` 
 - push changes to github new-branch
 ### `git pull origin master` 
@@ -38,7 +36,9 @@
   - GitHub: `git push origin --delete feature`
 ### `git config --global credential.helper store`
 - save credentials
-### `git revert <hash>`
+### `git revert <commit hash>` # commit hash -> from "git log"
+- you did the thing, and then you will undo the thing by `git revert`
+- ??? did not work for me
 ### `git reset --hard`
 ### `git push --force origin master`
 ### `git stash`
