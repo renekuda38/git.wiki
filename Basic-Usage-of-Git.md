@@ -41,7 +41,7 @@
 - ??? did not work for me
 ### `git reset --hard <commit hash>` - locally
 - it will make chosen commit hash the latest git commit (only this and older will be visible)
-### `git push --force origin master` - on GitHub
+### `git push --force origin master` - on GitHub (or other remote commit history)
 - do same `git reset --hard <commit hash>` on GitHub
 ### `git stash`
 - it stash what you have currently saved locally
