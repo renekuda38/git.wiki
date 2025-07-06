@@ -39,6 +39,10 @@
 ### `git revert <commit hash>` # commit hash -> from "git log"
 - you did the thing, and then you will undo the thing by `git revert`
 - ??? did not work for me
-### `git reset --hard`
-### `git push --force origin master`
+### `git reset --hard <commit hash>` - locally
+- it will make chosen commit hash the latest git commit (only this and older will be visible)
+### `git push --force origin master` - on GitHub
+- do same `git reset --hard <commit hash>` on GitHub
 ### `git stash`
+- it stash what you have currently saved locally
+- you can do `stash` and then `reset --hard` and `stash pop`
