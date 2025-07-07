@@ -19,7 +19,7 @@
 ### `git push origin master` 
 - push changes to github new-branch
 ### `git pull origin master` 
-- pull changes from github master
+- pull changes from github master or other branch (_feature_ if stated)
 ### `git checkout -b <name-of-new-branch>` or `git switch -c <name-of-new-branch>`
 - create a new branch
 - a new branch can be merged to master
