@@ -14,6 +14,7 @@
 - log of all your saved changes
 ### `git checkout <name of branch>` or `git switch <name of branch>`
 - switch to the desired branch
+- [the difference between branch, switch and checkout](https://github.com/renekuda38/git/wiki/branch-vs-switch-vs-checkout)
 ### `git checkout <hash of branch from git log cmd>`
 - go back to your previous version (but it goes to different branch)
 ### `git push origin master` 
