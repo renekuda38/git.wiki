@@ -9,7 +9,8 @@ git branch -M main
 git remote add origin https://github.com/renekuda38/<repository-name>.git
 git push -u origin main # main or master - check it with "git branch"
 # use above command if it's first push after creation of repository
-# if it's not first time -> git push
+# or after switching the branch
+# if it's not first time or after branch switching -> git push
 ```
 ### Github Login Prompt after `git push`
 ``` bash
