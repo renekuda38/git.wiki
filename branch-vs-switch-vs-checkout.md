@@ -1,65 +1,65 @@
-Samozrejme! Tu je upravená verzia bez zbytočných nadpisov ako `bash`, `Copy`, `Edit`:
+Sure! Here's the English version of your Git branch commands overview in clean Markdown format:
 
 ---
 
-# 🌿 Práca s vetvami v Gite
+# 🌿 Working with Branches in Git
 
 ## 🧱 1. `git branch`
 
-Používa sa **iba na vytvorenie novej vetvy**, ale **neprepne ťa na ňu**.
+Used **only to create a new branch**, but **does not switch you to it**.
 
 ```bash
 git branch feature/login_system
 ```
 
-➡️ Vytvorí novú vetvu `feature/login_system`.
-🔹 Zostávaš na aktuálnej vetve (napr. `main`).
+➡️ Creates a new branch called `feature/login_system`.
+🔹 You remain on the current branch (e.g., `main`).
 
 ---
 
 ## 🔀 2. `git switch`
 
-Je to **novší príkaz** (od Git 2.23) určený **čisto na prácu s vetvami**.
+A **newer command** (since Git 2.23) made **specifically for working with branches**.
 
-* Prepnutie na existujúcu vetvu:
+* Switch to an existing branch:
 
   ```bash
   git switch develop
   ```
 
-* Vytvorenie a prepnutie na novú vetvu:
+* Create and switch to a new branch:
 
   ```bash
   git switch -c feature/login_system
   ```
 
-✅ **Odporúčaný spôsob pri modernej práci s Gitom** – prehľadný, čitateľný a bezpečný.
+✅ **Recommended for modern Git usage** – clean, readable, and safe.
 
 ---
 
 ## 📦 3. `git checkout`
 
-**Starší, univerzálnejší príkaz**, používa sa aj na:
+An **older, more universal command**, used for:
 
-* prepínanie vetiev
+* switching branches
 
-* obnovu súborov
+* restoring files
 
-* checkout starších commitov
+* checking out older commits
 
-* Prepnutie na existujúcu vetvu:
+* Switch to an existing branch:
 
   ```bash
   git checkout feature/login_system
   ```
 
-* Vytvorenie novej vetvy a prepnutie na ňu:
+* Create and switch to a new branch:
 
   ```bash
   git checkout -b feature/login_system
   ```
 
-* Obnovenie konkrétneho súboru:
+* Restore a specific file:
 
   ```bash
   git checkout file.txt
@@ -67,12 +67,12 @@ Je to **novší príkaz** (od Git 2.23) určený **čisto na prácu s vetvami**.
 
 ---
 
-## ✨ Zhrnutie
+## ✨ Summary
 
-| Príkaz         | Vytvorenie vetvy | Prepnutie vetvy | Obnova súborov | Odporúčané použitie        |
-| -------------- | ---------------- | --------------- | -------------- | -------------------------- |
-| `git branch`   | ✅                | ❌               | ❌              | Len na vytvorenie vetvy    |
-| `git switch`   | ✅ (`-c`)         | ✅               | ❌              | Moderný, čitateľný prístup |
-| `git checkout` | ✅ (`-b`)         | ✅               | ✅              | Starší, univerzálny príkaz |
+| Command        | Create Branch | Switch Branch | Restore Files | Recommended Use            |
+| -------------- | ------------- | ------------- | ------------- | -------------------------- |
+| `git branch`   | ✅             | ❌             | ❌             | Only for creating branches |
+| `git switch`   | ✅ (`-c`)      | ✅             | ❌             | Modern, readable approach  |
+| `git checkout` | ✅ (`-b`)      | ✅             | ✅             | Older, universal command   |
 
 ---
