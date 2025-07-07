@@ -36,6 +36,7 @@
   - GitHub: `git push origin --delete feature`
 ### `git config --global credential.helper store`
 - save credentials
+- you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
 ### `git revert <commit hash>` # commit hash -> from "git log"
 - you did the thing, and then you will undo the thing by `git revert`
 - ??? did not work for me
