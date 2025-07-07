@@ -30,6 +30,7 @@
 - check https://github.com/renekuda38/git/wiki/Git-and-GitHub#having-repository-on-github-and-want-to-pull-it-locally
 ### `git push --set-upstream origin feature` or `git push -u origin feature`
 - set upstream for branch you switched to (working on _feature_ instead of _main_)
+- [or when you initially creating the repo and want to push it](https://github.com/renekuda38/git/wiki/Git-and-GitHub#creating-git-repo-locally-and-pushing-it-to-github)
 ### `git merge feature`
 - if working on feature branch and then you want to save the changes you made to main
 - once you merge and you do not need feature branch anymore, you can deleted it:
