@@ -1,7 +1,3 @@
-Sure! Here's the English version of your Git branch commands overview in clean Markdown format:
-
----
-
 # 🌿 Working with Branches in Git
 
 ## 🧱 1. `git branch`
