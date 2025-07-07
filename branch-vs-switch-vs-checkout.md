@@ -1,6 +1,6 @@
-# 🌿 Working with Branches in Git
+# Working with Branches in Git
 
-## 🧱 1. `git branch`
+## 1. `git branch`
 
 Used **only to create a new branch**, but **does not switch you to it**.
 
@@ -13,7 +13,7 @@ git branch feature/login_system
 
 ---
 
-## 🔀 2. `git switch`
+## 2. `git switch`
 
 A **newer command** (since Git 2.23) made **specifically for working with branches**.
 
@@ -29,11 +29,11 @@ A **newer command** (since Git 2.23) made **specifically for working with branch
   git switch -c feature/login_system
   ```
 
-✅ **Recommended for modern Git usage** – clean, readable, and safe.
+**Recommended for modern Git usage** – clean, readable, and safe.
 
 ---
 
-## 📦 3. `git checkout`
+## 3. `git checkout`
 
 An **older, more universal command**, used for:
 
@@ -63,7 +63,7 @@ An **older, more universal command**, used for:
 
 ---
 
-## ✨ Summary
+## Summary
 
 | Command        | Create Branch | Switch Branch | Restore Files | Recommended Use            |
 | -------------- | ------------- | ------------- | ------------- | -------------------------- |
