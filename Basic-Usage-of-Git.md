@@ -50,3 +50,5 @@
 ### `git stash`
 - it stash what you have currently saved locally
 - you can do `stash` and then `reset --hard` and `stash pop`
+### `git rm -rf .git`
+- remove git / uninitialised git
