@@ -46,22 +46,33 @@
   - GitHub: `git push origin --delete feature`
 ## Revert to older branch
 ### `git revert <commit hash>`
-- you did the thing, and then you will undo the thing by `git revert` - 
+- it create the new commit that will revert / undo the changes made in provided commit
+- you did the thing, and then you will undo the thing by `git revert`
 - if you have commits A B C D on your branch, and you `git revert B` (eg. you add line "Hello World" in B):
   - it means the state of the repo will be as it would be without B (line "Hello World" will be deleted)
-  - new commits: A <del>B</del> C D E
+  - new commits: A <del>B</del> C D E -> E is automatically created after `git revert`
 ### `git reset --hard <commit hash>` - locally
-- it will make chosen commit hash the latest git commit (only this and older will be visible)
+- it will make chosen commit hash the latest commit in git branch (only this and older will be visible, newer are deleted)
 - `git reset --hard` - deletes everything
-
-### `git push --force origin master` - on GitHub (or other remote commit history)
-- do same `git reset --hard <commit hash>` on GitHub
+- `git reset --soft`
+- `git reset`
+- you need to run `git push --force origin master` to push the new state of branch to GitHub
+### `git checkout <hash of branch from git log cmd>`
+- go back to desired commit
+- you get to detached HEAD mode
+  - you are not on any branch, you are only looking to that commit
+  - it does not edit the history or add new commit
+- you can create a new branch after you go back to older commit - that branch will be starting from that commit
+  - ``` bash
+  A -- B -- B1       (nova-vetva)
+       \
+        C -- D     (napr. vetva D)
+  ```
 
 ### `git stash`
 - it stash what you have currently saved locally
 - you can do `stash` and then `reset --hard` and `stash pop`
-### `git checkout <hash of branch from git log cmd>`
-- go back to your previous version (but it goes to different branch)
+
 ### `git config --global credential.helper store`
 - save credentials
 - you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
