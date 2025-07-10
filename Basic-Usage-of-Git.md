@@ -1,4 +1,4 @@
-## Initial and status commands
+## Initial and status commands - create git repo and push / pull files
 ### `git init`
 - initializing your folder / project with git
 - make a git repo from your local directory
