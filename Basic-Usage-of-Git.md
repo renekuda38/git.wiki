@@ -52,7 +52,8 @@
   - it means the state of the repo will be as it would be without B (line "Hello World" will be deleted)
   - new commits: A <del>B</del> C D E -> E is automatically created after `git revert`
 ### `git reset --hard <commit hash>` - locally
-- it will make chosen commit hash the latest commit in git branch (only this and older will be visible, newer are deleted)
+- it will make exactly that chosen commit hash the latest commit in git branch (only this and older will be visible, newer are deleted)
+- it will not create any new commits
 - `git reset --hard` - deletes everything
 - `git reset --soft`
 - `git reset`
@@ -64,11 +65,11 @@
   - it does not edit the history or add new commit
 - you can create a new branch after you go back to older commit - that branch will be starting from that commit
   ``` bash
-  A -- B -- B1       (nova-vetva)
+  A -- B -- B1       (new-branch)
        \
-        C -- D     (napr. vetva D)
+        C -- D    
   ```
-
+## Other
 ### `git stash`
 - it stash what you have currently saved locally
 - you can do `stash` and then `reset --hard` and `stash pop`
