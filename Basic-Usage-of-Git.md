@@ -13,7 +13,7 @@
 ### `git commit -m <message>`
 - actually commits (saves) the changes
 - switch `-m` used to type descriptive message about what have happened since last commit
-### 'git commit -am "<message>"'
+### `git commit -am "<message>"`
 - add and commit in one command
 ### `git push --set-upstream origin feature` or `git push -u origin feature`
 - set upstream for branch you switched to (working on _feature_ instead of _main_)
