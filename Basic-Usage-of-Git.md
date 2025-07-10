@@ -1,6 +1,8 @@
 ## Initial and status commands
 ### `git init`
 - initializing your folder / project with git
+- make a git repo from your local directory
+- it creates a directory '.git', where all configurations and data are saved
 ### `git add <file>` (opposite - `git reset <file>`)
 - what you want to save (add to branch, stage the file)
 - most of the time command `git add .` is used
