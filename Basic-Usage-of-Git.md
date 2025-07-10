@@ -44,9 +44,12 @@
 - once you merge and you do not need feature branch anymore, you can deleted it:
   - locally: `git branch -d feature`
   - GitHub: `git push origin --delete feature`
-
+## Revert to older branch
 ### `git revert <commit hash>`
-- you did the thing, and then you will undo the thing by `git revert`
+- you did the thing, and then you will undo the thing by `git revert` - 
+- if you have commits A B C D on your branch, and you `git revert B` (eg. you add line "Hello World" in B):
+  - it means the state of the repo will be as it would be without B (line "Hello World" will be deleted)
+  - new commits: A <del>B</del> C D E
 ### `git reset --hard <commit hash>` - locally
 - it will make chosen commit hash the latest git commit (only this and older will be visible)
 - `git reset --hard` - deletes everything
