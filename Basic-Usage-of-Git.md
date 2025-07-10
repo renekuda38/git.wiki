@@ -6,7 +6,7 @@
 - most of the time command `git add .` is used
 - stores info about what will go into commit -> the files are staged
 - same can be done with + and - symbols on left panel -> source control -> changes in VS Code
-<img src="https://github.com/user-attachments/assets/01c19d4b-882e-4ab7-9363-6b2eb6527055" alt="Popis obrázku" width="300" height="200">
+<img src="https://github.com/user-attachments/assets/01c19d4b-882e-4ab7-9363-6b2eb6527055" alt="Popis obrázku" width="500" height="400">
 ### `git commit -m <message>`
 - actually commits (saves) the changes
 - switch `-m` used to type descriptive message about what have happened since last commit
