@@ -26,38 +26,39 @@
 - pull changes from GitHub from desired change
 ### `git status` 
 - check status of changes
-### `git pull`
-- check https://github.com/renekuda38/git/wiki/Git-and-GitHub#having-repository-on-github-and-want-to-pull-it-locally
-### `git rm -rf .git`
-- remove git / uninitialised git
-
+### `git pull` / `git push`
+- once you have upstream set, you can use these to pull / push the data 
 ### `git log`
 - log of all your saved changes
+### `git rm -rf .git`
+- remove git / uninitialised git
+## Switching branches
 ### `git checkout <name of branch>` or `git switch <name of branch>`
 - switch to the desired branch
 - [the difference between branch, switch and checkout](https://github.com/renekuda38/git/wiki/branch-vs-switch-vs-checkout)
-### `git checkout <hash of branch from git log cmd>`
-- go back to your previous version (but it goes to different branch)
 ### `git checkout -b <name-of-new-branch>` or `git switch -c <name-of-new-branch>`
 - create a new branch
-- a new branch can be merged to master
+## Merging branches
 ### `git merge feature`
 - if working on feature branch and then you want to save the changes you made to main
 - once you merge and you do not need feature branch anymore, you can deleted it:
   - locally: `git branch -d feature`
   - GitHub: `git push origin --delete feature`
-### `git config --global credential.helper store`
-- save credentials
-- you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
-### `git revert <commit hash>` # commit hash -> from "git log"
+
+### `git revert <commit hash>`
 - you did the thing, and then you will undo the thing by `git revert`
-- ??? did not work for me
 ### `git reset --hard <commit hash>` - locally
 - it will make chosen commit hash the latest git commit (only this and older will be visible)
 - `git reset --hard` - deletes everything
+
 ### `git push --force origin master` - on GitHub (or other remote commit history)
 - do same `git reset --hard <commit hash>` on GitHub
 
 ### `git stash`
 - it stash what you have currently saved locally
 - you can do `stash` and then `reset --hard` and `stash pop`
+### `git checkout <hash of branch from git log cmd>`
+- go back to your previous version (but it goes to different branch)
+### `git config --global credential.helper store`
+- save credentials
+- you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
