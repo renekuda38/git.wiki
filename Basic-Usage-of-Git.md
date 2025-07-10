@@ -14,7 +14,8 @@
 - actually commits (saves) the changes
 - switch `-m` used to type descriptive message about what have happened since last commit
 ### `git commit -am "<message>"`
-- add and commit in one command
+- add and commit in one command, BUT - the files have to be already tracked -> via `git add`
+- so it did not work with completely new files
 ### `git push --set-upstream origin feature` or `git push -u origin feature`
 - set upstream for branch you switched to (working on _feature_ instead of _main_)
 - [or when you initially creating the repo and want to push it for the first time to GitHub](https://github.com/renekuda38/git/wiki/Git-and-GitHub#creating-git-repo-locally-and-pushing-it-to-github)
