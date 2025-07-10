@@ -13,6 +13,22 @@
 ### `git commit -m <message>`
 - actually commits (saves) the changes
 - switch `-m` used to type descriptive message about what have happened since last commit
+### 'git commit -am "<message>"'
+- add and commit in one command
+### `git push --set-upstream origin feature` or `git push -u origin feature`
+- set upstream for branch you switched to (working on _feature_ instead of _main_)
+- [or when you initially creating the repo and want to push it for the first time to GitHub](https://github.com/renekuda38/git/wiki/Git-and-GitHub#creating-git-repo-locally-and-pushing-it-to-github)
+### `git push origin <branch-name>` 
+- push changes to GitHub for the desired branch
+### `git pull origin <branch-name>` 
+- pull changes from GitHub from desired change
+### `git status` 
+- check status of changes
+### `git pull`
+- check https://github.com/renekuda38/git/wiki/Git-and-GitHub#having-repository-on-github-and-want-to-pull-it-locally
+### `git rm -rf .git`
+- remove git / uninitialised git
+
 ### `git log`
 - log of all your saved changes
 ### `git checkout <name of branch>` or `git switch <name of branch>`
@@ -23,17 +39,6 @@
 ### `git checkout -b <name-of-new-branch>` or `git switch -c <name-of-new-branch>`
 - create a new branch
 - a new branch can be merged to master
-### `git push origin master` 
-- push changes to github new-branch
-### `git pull origin master` 
-- pull changes from github master or other branch (_feature_ if stated)
-### `git status` 
-- check status of changes
-### `git pull`
-- check https://github.com/renekuda38/git/wiki/Git-and-GitHub#having-repository-on-github-and-want-to-pull-it-locally
-### `git push --set-upstream origin feature` or `git push -u origin feature`
-- set upstream for branch you switched to (working on _feature_ instead of _main_)
-- [or when you initially creating the repo and want to push it](https://github.com/renekuda38/git/wiki/Git-and-GitHub#creating-git-repo-locally-and-pushing-it-to-github)
 ### `git merge feature`
 - if working on feature branch and then you want to save the changes you made to main
 - once you merge and you do not need feature branch anymore, you can deleted it:
@@ -50,8 +55,7 @@
 - `git reset --hard` - deletes everything
 ### `git push --force origin master` - on GitHub (or other remote commit history)
 - do same `git reset --hard <commit hash>` on GitHub
+
 ### `git stash`
 - it stash what you have currently saved locally
 - you can do `stash` and then `reset --hard` and `stash pop`
-### `git rm -rf .git`
-- remove git / uninitialised git
