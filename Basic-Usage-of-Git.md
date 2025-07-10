@@ -79,7 +79,10 @@
 - it points to the latest commit - when you do new, it will move to new
 ## Other
 ### `git stash`
-- it stash what you have currently saved locally
+- it stash what you have currently saved locally:
+  - in working directory (before `git add`)
+  - in staging area (after `git add`)
+  - it DOES NOT save what is committed already
 - you can do `stash` and then `reset --hard` and `stash pop`
 ### `git config --global credential.helper store`
 - save credentials
