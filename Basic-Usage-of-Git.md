@@ -19,6 +19,7 @@
 ### `git push --set-upstream origin feature` or `git push -u origin feature`
 - set upstream for branch you switched to (working on _feature_ instead of _main_)
 - [or when you initially creating the repo and want to push it for the first time to GitHub](https://github.com/renekuda38/git/wiki/Git-and-GitHub#creating-git-repo-locally-and-pushing-it-to-github)
+- tracking relationship is set between local and remote branch (upstream) branch
 ### `git push origin <branch-name>` 
 - push changes to GitHub for the desired branch
 ### `git pull origin <branch-name>` 
