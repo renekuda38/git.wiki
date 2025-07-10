@@ -63,7 +63,7 @@
   - you are not on any branch, you are only looking to that commit
   - it does not edit the history or add new commit
 - you can create a new branch after you go back to older commit - that branch will be starting from that commit
-  - ``` bash
+  ``` bash
   A -- B -- B1       (nova-vetva)
        \
         C -- D     (napr. vetva D)
