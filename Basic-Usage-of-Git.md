@@ -33,11 +33,11 @@
 ### `git rm -rf .git`
 - remove git / uninitialised git
 ## Switching branches
-### `git checkout <name of branch>` or `git switch <name of branch>`
+### `git checkout -b <branch>` or `git switch -c <branch>`
+- create a new branch
+### `git checkout <branch>` or `git switch <branch>`
 - switch to the desired branch
 - [the difference between branch, switch and checkout](https://github.com/renekuda38/git/wiki/branch-vs-switch-vs-checkout)
-### `git checkout -b <name-of-new-branch>` or `git switch -c <name-of-new-branch>`
-- create a new branch
 ## Merging branches
 ### `git merge feature`
 - if working on feature branch and then you want to save the changes you made to main
