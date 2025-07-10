@@ -24,6 +24,9 @@
 - push changes to GitHub for the desired branch
 ### `git pull origin <branch-name>` 
 - pull changes from GitHub from desired change
+### `_origin_`
+- it's alias for remote repositary
+- you can name it how you want, but it's convention to name it origin
 ### `git status` 
 - check status of changes
 ### `git pull` / `git push`
