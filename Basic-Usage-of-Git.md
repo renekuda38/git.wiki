@@ -69,11 +69,18 @@
        \
         C -- D    
   ```
+## HEAD and main (master)
+### HEAD
+- pointer to current commit or branch
+- if you change the branch the HEAD goes with you
+- if you are in **detached HEAD** mode - HEAD is pointing directly on that commit not on branch
+### main (master)
+- name of branch
+- it points to the latest commit - when you do new, it will move to new
 ## Other
 ### `git stash`
 - it stash what you have currently saved locally
 - you can do `stash` and then `reset --hard` and `stash pop`
-
 ### `git config --global credential.helper store`
 - save credentials
 - you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
