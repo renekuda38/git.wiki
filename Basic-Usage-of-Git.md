@@ -81,7 +81,7 @@
 - name of branch
 - it points to the latest commit - when you do new, it will move to new
 ### origin/main - remote
-- name of remote branch (github)
+- name of remote repo / branch (github)
 ## Other
 ### `git stash`
 - it stash what you have currently saved locally:
