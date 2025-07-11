@@ -6,10 +6,11 @@
 ### `git add <file>` (opposite - `git reset <file>`)
 - what you want to save (add to branch, stage the file)
 - most of the time command `git add .` is used
-- stores info about what will go into commit -> the files are staged
+- stores info about what will go into commit -> the files are staged (saved in staging area)
 - same can be done with + and - symbols on left panel -> source control -> changes in VS Code
 <img src="https://github.com/user-attachments/assets/01c19d4b-882e-4ab7-9363-6b2eb6527055" alt="Popis obrázku" width="500" height="400">
-
+### `git reset <file>` (opposite - `git add <file>`)
+- remove files from staging area and move it to working area
 ### `git commit -m <message>`
 - actually commits (saves) the changes
 - switch `-m` used to type descriptive message about what have happened since last commit
