@@ -77,9 +77,11 @@
 - pointer to current commit or branch
 - if you change the branch the HEAD goes with you
 - if you are in **detached HEAD** mode - HEAD is pointing directly on that commit not on branch
-### main (master)
+### main (master) - local
 - name of branch
 - it points to the latest commit - when you do new, it will move to new
+### origin/main - remote
+- name of remote branch (github)
 ## Other
 ### `git stash`
 - it stash what you have currently saved locally:
