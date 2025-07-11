@@ -110,3 +110,6 @@
 ### Naming conventions while creating branch
 - `feature/login`
 - `bug/order_form`
+### `git checkout -- .`
+- undo changes that was done in working area
+- it will put the modified files in working area in a state that they were in last commit
