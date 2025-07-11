@@ -90,3 +90,5 @@
 ### `git config --global credential.helper store`
 - save credentials
 - you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
+### `git config --global credential..username "renekuda38"`
+- specify username
