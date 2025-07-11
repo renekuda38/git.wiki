@@ -103,3 +103,6 @@
 - you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
 ### `git config --global credential..username "renekuda38"`
 - specify username
+### Naming conventions while creating branch
+- `feature/login`
+- `bug/order_form`
