@@ -56,10 +56,14 @@
   - new commits: A <del>B</del> C D E -> E is automatically created after `git revert`
 ### `git reset --hard <commit hash>` - locally
 - it will make exactly that chosen commit hash the latest commit in git branch (only this and older will be visible, newer are deleted)
-- it will not create any new commits
-- `git reset --hard` - deletes everything
+- it will not create any new commits - same older commit become active again
+- `git reset --hard`
+  - deletes everything
+  - changes and commits created after chosen commit are lost
 - `git reset --soft`
-- `git reset`
+  - puts the changes to the staging area (`git add` zone)
+- `git reset --mixed` = `git reset` 
+  - puts the changes to working directory (unstaged)
 - you need to run `git push --force origin master` to push the new state of branch to GitHub
 ### `git checkout <hash of branch from git log cmd>`
 - go back to desired commit
