@@ -125,5 +125,5 @@ origin	https://github.com/renekuda38/test.git (fetch)
 origin	https://github.com/renekuda38/test.git (push)
 ```
 - `(fetch)`: where changes are downloaded from (`git pull`, `git fetch`).
-- `(push)`: where updates are uploaded to (`git push`).
+- `(push)`: where changes are uploaded to (`git push`).
 
