@@ -1,6 +1,6 @@
 ## Creating git repo locally and pushing it to GitHub
 ``` bash
-# you must to have ready GitHub repo when pushing from new local repo
+# you must have a GitHub repo ready before pushing from a new local repo
 mkdir testDir; cd testDir
 touch queries.sql
 git init
