@@ -40,8 +40,10 @@
   - LOCAL_FOLDER -> REMOTE_FOLDER -> FILE_1, FILE_2, FILE_3, FILE_4
 - use `git clone <repo> .` - dot in the end to copy all files to local folder
   - LOCAL_FOLDER -> FILE_1, FILE_2, FILE_3, FILE_4
-### `git log`
+### `git log --all --graph`
 - log of all your saved changes
+- `--all` - shows all branches, not only one you are currently on
+- `--graph` - shows branches visually
 ### `git rm -rf .git`
 - remove git / uninitialised git
 ## Switching branches
