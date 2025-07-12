@@ -35,3 +35,5 @@ $ pbcopy < ~/.ssh/id_ed25519.pub
 # Copies the contents of the id_ed25519.pub file to your clipboard
 ```
 - then paste the key to GitHub SSH settings
+### 5. Now connect to GitHub repo via SSH
+- `git remote add origin git@github.com:renekuda38/git.git`
