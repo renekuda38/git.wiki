@@ -103,11 +103,13 @@
 - name of remote repo / branch (github)
 ## Other
 ### `git stash`
-- it stash what you have currently saved locally:
+- it stashes what you have currently saved locally:
   - in working directory (before `git add`)
   - in staging area (after `git add`)
   - it DOES NOT save what is committed already
 - you can do `stash` and then `reset --hard` and `stash pop`
+- it's same cmd as `git stash push`
+  - this command allows adding options to it -> git stash push -m "log form fix in progress"
 ### `git config --global credential.helper store`
 - save credentials
 - you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
