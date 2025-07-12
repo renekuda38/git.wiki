@@ -37,7 +37,7 @@
 ### `git pull` / `git push`
 - once you have upstream set, you can use these to pull / push the data 
 ### `git pull` = `git fetch` + `git merge`
-- 
+-[check it visually](https://github.com/renekuda38/git/wiki/Basic-Usage-of-Git#visual-representation-of-data-flow-between-local-and-remote-repo)
 ### `git clone <repo>`
 - create a NEW FOLDER within local folder
   - LOCAL_FOLDER -> REMOTE_FOLDER -> FILE_1, FILE_2, FILE_3, FILE_4
