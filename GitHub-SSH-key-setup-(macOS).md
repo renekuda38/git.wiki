@@ -15,6 +15,7 @@ But feel free to use it.
 ### 3. Add SSH key to the ssh-agent
 **3.1 Start ssh-agent in the background**
 - `eval "$(ssh-agent -s)"`
+
 **3.2. Modify `~/.ssh/config` file**
 ``` bash
 touch ~/.ssh/config # if it's not created already
