@@ -26,3 +26,7 @@ Host github.com
   UseKeychain yes # if you used passphrase for your key
   IdentityFile ~/.ssh/id_ed25519 # name based on your file
 ```
+**3.3 Add your SSH private key to the ssh-agent and store your passphrase in the keychain**
+- `ssh-add --apple-use-keychain ~/.ssh/id_ed25519`
+- `--apple-use-keychain` = `-K`
+
