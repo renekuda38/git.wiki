@@ -4,5 +4,9 @@ But feel free to use it.
 **Check the [official guides](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys).**
 ***
 
-### 1. `ls -al ~/.ssh`
-- check existing SSH keys in your home directory
+### 1. Check existing SSH keys in your home directory
+- `ls -al ~/.ssh`
+### 2. Generate SSH keys
+- `ssh-keygen -t ed25519 -C "your_email@example.com"`
+- if you are using a legacy system that doesn't support the Ed25519 algorithm, use:
+  `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
