@@ -13,20 +13,20 @@ But feel free to use it.
   `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
 ### 3. Add SSH key to the ssh-agent
-**3.1 Start ssh-agent in the background**
-- `eval "$(ssh-agent -s)"`
+  **3.1 Start ssh-agent in the background**
+  - `eval "$(ssh-agent -s)"`
 
-**3.2. Modify `~/.ssh/config` file**
-``` bash
-touch ~/.ssh/config # if it's not created already
+  **3.2. Modify `~/.ssh/config` file**
+  ``` bash
+  touch ~/.ssh/config # if it's not created already
 
-# put below text into that file:
-Host github.com
-  AddKeysToAgent yes
-  UseKeychain yes # if you used passphrase for your key
-  IdentityFile ~/.ssh/id_ed25519 # name based on your file
-```
-**3.3 Add your SSH private key to the ssh-agent and store your passphrase in the keychain**
-- `ssh-add --apple-use-keychain ~/.ssh/id_ed25519`
-- `--apple-use-keychain` = `-K`
+  # put below text into that file:
+  Host github.com
+    AddKeysToAgent yes
+    UseKeychain yes # if you used passphrase for your key
+    IdentityFile ~/.ssh/id_ed25519 # name based on your file
+  ```
+  **3.3 Add your SSH private key to the ssh-agent and store your passphrase in the keychain**
+  - `ssh-add --apple-use-keychain ~/.ssh/id_ed25519`
+  - `--apple-use-keychain` = `-K`
 
