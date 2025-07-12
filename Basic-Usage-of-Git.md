@@ -126,4 +126,6 @@ origin	https://github.com/renekuda38/test.git (push)
 ```
 - `(fetch)`: where changes are downloaded from (`git pull`, `git fetch`).
 - `(push)`: where changes are uploaded to (`git push`).
+### `git remote remove <repo>`
+- to remove a remote repo, eg. origin
 
