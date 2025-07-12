@@ -107,8 +107,10 @@
 ### `git config --global credential.helper store`
 - save credentials
 - you type this command and after it when you will be prompted for credentials to eg. GitHub only for that one time
-### `git config --global credential..username "renekuda38"`
+### `git config --global credential.username "renekuda38"`
 - specify username
+### `git config --global alias.cm "commit -m"` -> `git cm`
+- creates alias
 ### Naming conventions while creating branch
 - `feature/login`
 - `bug/order_form`
