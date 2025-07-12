@@ -117,3 +117,13 @@
 ### `git checkout -- .`
 - undo changes that was done in working area
 - it will put the modified files in working area in a state that they were in last commit
+### `git remote -v`
+- remote repos list
+``` bash
+renemartin@Renes-Mac-mini ~/test/test  $ git remote -v
+origin	https://github.com/renekuda38/test.git (fetch)
+origin	https://github.com/renekuda38/test.git (push)
+```
+- `(fetch)`: where changes are downloaded from (`git pull`, `git fetch`).
+- `(push)`: where updates are uploaded to (`git push`).
+
