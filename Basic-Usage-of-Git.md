@@ -5,7 +5,7 @@
 - it creates a directory '.git', where all configurations and data are saved
 ### `git add <file>` (opposite - `git reset <file>`)
 - what you want to save (add to branch, stage the file)
-- most of the time command `git add .` is used
+- most of the time command `git add .` is used - **dot (`.`)** means all files inside the directory
 - stores info about what will go into commit -> the files are staged (saved in staging area)
 - same can be done with + and - symbols on left panel -> source control -> changes in VS Code
 ### `git reset <file>` (opposite - `git add <file>`)
