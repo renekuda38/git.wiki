@@ -6,7 +6,7 @@
 
 [Git & GitHub Crash Course 2025](https://www.youtube.com/watch?v=vA5TTz6BXhY)
 
-I recommend these series the most:
+### I recommend this series the most:
 
 [Git and GitHub - Zero to Pro (Part 1)](https://www.youtube.com/watch?v=hrTQipWp6co&t=1657s&pp=ygUKZ2l0IHBhcnQgMtIHCQnYCQGHKiGM7w%3D%3D)
 
