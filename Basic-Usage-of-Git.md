@@ -30,8 +30,8 @@
 ### `git pull origin <branch-name>` 
 - pull changes from GitHub from desired change
 ### `origin`
-- it's alias for remote repositary
-- you can name it how you want, but it's convention to name it origin
+- it's alias for remote repositary **(if you want GitHub, then origin is GitHub)**
+- you can name it how you want, but it's convention to name it _origin_
 ### `git status` 
 - check status of changes
 ### `git pull` / `git push`
