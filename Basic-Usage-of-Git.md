@@ -96,6 +96,15 @@
 - pointer to current commit or branch
 - if you change the branch the HEAD goes with you
 - if you are in **detached HEAD** mode - HEAD is pointing directly on that commit not on branch
+``` bash
+commit 735548fae66bf9471e6cdcf898f0a45c7e924a39 (HEAD -> master, new-feature)
+Merge: 9be23ea 6bd4d22
+Author: Simon Bao <simon@supersimple.dev>
+Date:   Sat Jun 5 10:57:05 2021 +0800
+
+    Merge conflict resolved
+```
+  - in code above, we're on `master` branch, if we're on `new-feature` then: `(HEAD -> new-feature, master)`
 ### main (master) - local
 - name of branch
 - it points to the latest commit - when you do new, it will move to new
