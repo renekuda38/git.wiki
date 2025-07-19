@@ -11,7 +11,7 @@
 ### `git reset <file>` (opposite - `git add <file>`)
 - remove files from staging area and move it to working area
 ### Visual representation of data flow between local and remote repo
-<div>
+<div style="margin-left: 50px;">
 <img src="https://github.com/user-attachments/assets/01c19d4b-882e-4ab7-9363-6b2eb6527055" alt="Popis obrázku" width="500" height="400">
 </div>
 
