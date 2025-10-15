@@ -54,7 +54,7 @@
 - remove git / uninitialised git
 ## Switching branches
 ### `git checkout -b <branch>` or `git switch -c <branch>`
-- create a new branch
+- create a new branch and switch to it immediately
 ### `git checkout <branch>` or `git switch <branch>`
 - switch to the desired branch
 - [the difference between branch, switch and checkout](https://github.com/renekuda38/git/wiki/branch-vs-switch-vs-checkout)
